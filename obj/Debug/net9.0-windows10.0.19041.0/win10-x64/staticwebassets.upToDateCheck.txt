@@ -1,0 +1,10 @@
+wwwroot\css\app.css
+wwwroot\css\bootstrap\bootstrap.min.css
+wwwroot\css\bootstrap\bootstrap.min.css.map
+wwwroot\index.html
+wwwroot\images\student1.jpg
+wwwroot\images\college.png
+D:\Dotnet Workshop\MauiApp1\MauiApp1\wwwroot\css\app.css
+D:\Dotnet Workshop\MauiApp1\MauiApp1\wwwroot\css\bootstrap\bootstrap.min.css
+D:\Dotnet Workshop\MauiApp1\MauiApp1\wwwroot\css\bootstrap\bootstrap.min.css.map
+D:\Dotnet Workshop\MauiApp1\MauiApp1\wwwroot\index.html
